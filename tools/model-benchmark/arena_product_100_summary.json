@@ -1,0 +1,116 @@
+{
+  "scores": {
+    "dda": {
+      "tp": 48,
+      "fn": 2,
+      "tn": 43,
+      "fp": 7,
+      "correct": 91,
+      "auc": 0.9716,
+      "median_seconds": 7.644
+    },
+    "detectra": {
+      "tp": 42,
+      "fn": 8,
+      "tn": 50,
+      "fp": 0,
+      "correct": 92,
+      "auc": 0.9816,
+      "median_seconds": 1.386
+    }
+  },
+  "paired_correct_dda_detectra": {
+    "0/1": 8,
+    "1/1": 84,
+    "1/0": 7,
+    "0/0": 1
+  },
+  "ai_generator_counts_total_dda_detectra": {
+    "Hunyuan v3": [
+      4,
+      4,
+      3
+    ],
+    "GLM Image": [
+      4,
+      4,
+      4
+    ],
+    "Leonardo Phoenix": [
+      3,
+      3,
+      3
+    ],
+    "Ideogram v3": [
+      3,
+      3,
+      2
+    ],
+    "Seedream": [
+      3,
+      2,
+      1
+    ],
+    "Gpt": [
+      3,
+      2,
+      2
+    ],
+    "Flux Pro v1.1": [
+      3,
+      3,
+      3
+    ],
+    "Recraft v3": [
+      3,
+      3,
+      2
+    ],
+    "Sd": [
+      3,
+      3,
+      3
+    ],
+    "Wan v2.6": [
+      3,
+      3,
+      3
+    ],
+    "Z": [
+      3,
+      3,
+      2
+    ],
+    "Flux Schnell": [
+      3,
+      3,
+      3
+    ],
+    "Gemini 3 Pro": [
+      3,
+      3,
+      2
+    ],
+    "Qwen 2512": [
+      3,
+      3,
+      3
+    ],
+    "Grok Aurora": [
+      3,
+      3,
+      3
+    ],
+    "Flux": [
+      3,
+      3,
+      3
+    ]
+  },
+  "source_formats": {
+    "real/JPEG": 50,
+    "ai/PNG": 22,
+    "ai/JPEG": 25,
+    "ai/WEBP": 3
+  }
+}
