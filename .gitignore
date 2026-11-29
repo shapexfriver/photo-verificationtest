@@ -5,3 +5,5 @@
 /results/
 /benchmark-v0.1.zip
 __pycache__/
+/web-demo/.local-app/
+/web-demo/.local-build-*/
