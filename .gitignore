@@ -1,0 +1,7 @@
+/.env
+/.venv/
+/weights/
+/product-sample/
+/results/
+/benchmark-v0.1.zip
+__pycache__/
